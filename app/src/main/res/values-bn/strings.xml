@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Spendr</string>
+
+    <string name="tab_home">হোম</string>
+    <string name="tab_history">ইতিহাস</string>
+    <string name="tab_reports">রিপোর্ট</string>
+    <string name="tab_settings">সেটিংস</string>
+
+    <string name="today">আজ</string>
+    <string name="this_week">এই সপ্তাহ</string>
+    <string name="this_month">এই মাস</string>
+    <string name="expense">খরচ</string>
+    <string name="income">আয়</string>
+    <string name="balance">ব্যালেন্স</string>
+    <string name="todays_list">আজকের তালিকা</string>
+    <string name="no_transactions">এখনো কিছু নেই। যোগ করতে + চাপুন।</string>
+
+    <string name="add_expense">খরচ যোগ করুন</string>
+    <string name="add_transaction">লেনদেন যোগ করুন</string>
+    <string name="amount">পরিমাণ</string>
+    <string name="category">ক্যাটেগরি</string>
+    <string name="payment_method">পেমেন্ট মাধ্যম</string>
+    <string name="note_optional">নোট (ঐচ্ছিক)</string>
+    <string name="save">সেভ করুন</string>
+    <string name="back">ফিরে যান</string>
+    <string name="delete">মুছুন</string>
+    <string name="error_amount">সঠিক পরিমাণ লিখুন</string>
+
+    <string name="pay_cash">ক্যাশ</string>
+    <string name="pay_bkash">বিকাশ</string>
+    <string name="pay_nagad">নগদ</string>
+    <string name="pay_card">কার্ড</string>
+
+    <string name="theme">থিম</string>
+    <string name="theme_system">সিস্টেম</string>
+    <string name="theme_light">লাইট</string>
+    <string name="theme_dark">ডার্ক</string>
+    <string name="accent_color">অ্যাকশন কালার</string>
+    <string name="language">ভাষা</string>
+    <string name="language_system">ফোনের ভাষা</string>
+    <string name="income_tracking">আয় ট্র্যাকিং</string>
+    <string name="income_tracking_desc">আয় ও ব্যালেন্স দেখান (আয় শুরু হলে চালু করুন)</string>
+
+    <string name="spending_by_category">ক্যাটেগরি অনুযায়ী খরচ</string>
+    <string name="no_spending">এই মাসে কোনো খরচ নেই</string>
+
+    <string name="accent_navy">নেভি</string>
+    <string name="accent_green">সবুজ</string>
+    <string name="accent_purple">বেগুনি</string>
+    <string name="accent_orange">কমলা</string>
+    <string name="accent_red">লাল</string>
+    <string name="accent_pink">গোলাপি</string>
+    <string name="accent_teal">টিল</string>
+    <string name="accent_gold">সোনালি</string>
+</resources>
