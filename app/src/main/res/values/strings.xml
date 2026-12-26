@@ -52,4 +52,38 @@
     <string name="accent_pink">Pink</string>
     <string name="accent_teal">Teal</string>
     <string name="accent_gold">Gold</string>
+
+    <string name="greet_morning">Good morning</string>
+    <string name="greet_afternoon">Good afternoon</string>
+    <string name="greet_evening">Good evening</string>
+    <string name="greet_hello">Hello</string>
+    <string name="spent_today">Spent today</string>
+    <string name="entries_today">%1$s entries today</string>
+    <string name="last_7_days">Last 7 days</string>
+    <string name="empty_title">No spending yet today</string>
+    <string name="empty_body">Tap Add expense to record your first one.</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="pick_date">Pick date</string>
+    <string name="date_label">Date</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="search_hint">Search note or category</string>
+    <string name="clear">Clear</string>
+    <string name="deleted">Deleted</string>
+    <string name="undo">Undo</string>
+    <string name="total">Total</string>
+    <string name="daily_average">Daily average</string>
+    <string name="appearance">Appearance</string>
+    <string name="features">Features</string>
+    <string name="about">About</string>
+    <string name="about_desc">Offline expense tracker. Your data stays on your phone.</string>
+    <string name="version_label">Version %1$s</string>
+
+    <string name="this_month_spend">This month\'s spend</string>
+    <string name="below_last_month">%1$s below same days last month</string>
+    <string name="above_last_month">%1$s above same days last month</string>
+    <string name="recent_transactions">Recent transactions</string>
+    <string name="see_all">See all</string>
+    <string name="change_language">Change language</string>
+    <string name="change_theme">Change theme</string>
 </resources>

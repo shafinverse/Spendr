@@ -11,6 +11,7 @@ class SpendrRepository(db: SpendrDatabase) {
 
     fun total(type: String, r: DateRange) = tx.observeTotal(type, r.start, r.end)
     fun transactions(r: DateRange) = tx.observeBetween(r.start, r.end)
+    fun recent(limit: Int) = tx.observeRecent(limit)
     fun categoryTotals(type: String, r: DateRange) = tx.observeCategoryTotals(type, r.start, r.end)
 
     fun allCategories() = cat.observeAll()
@@ -18,6 +19,7 @@ class SpendrRepository(db: SpendrDatabase) {
 
     suspend fun add(t: TransactionEntity) = tx.insert(t)
     suspend fun delete(t: TransactionEntity) = tx.delete(t)
+    suspend fun restore(t: TransactionEntity) = tx.insert(t)
 
     fun budgets(month: String) = bud.observeMonth(month)
     suspend fun setBudget(b: BudgetEntity) = bud.upsert(b)
